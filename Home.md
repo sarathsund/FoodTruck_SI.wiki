@@ -20,4 +20,8 @@ Shifting the completed work to “Done” card in Kanban board and start to work
 Regular team meeting to demo the product developed and ability to adapt, improve, perform
 
 
+
+![](https://github.com/sarathreznov/FoodTruck_SI/blob/master/Documents/CloudArchitecture.jpg)
+
+
 https://trello.com/b/1sy8cyaY/food-truck-portal-development
