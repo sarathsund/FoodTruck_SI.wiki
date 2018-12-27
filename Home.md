@@ -19,7 +19,14 @@ Shifting the completed work to “Done” card in Kanban board and start to work
 **Retrospectives	**
 Regular team meeting to demo the product developed and ability to adapt, improve, perform
 
+**Application highlights**
 
+* Application authentication using Firebase
+* Application object storage and retrieval using S3 services
+* Vendor  promotions large-scale scale SES services
+* Simple, efficient NoSQL database for application data handling using Dynamodb
+* Custom utilities using Lambda functions
+* Elastic BeanStalk - One Stop Deployment 
 
 ![](https://github.com/sarathreznov/FoodTruck_SI/blob/master/Documents/CloudArchitecture.jpg)
 
